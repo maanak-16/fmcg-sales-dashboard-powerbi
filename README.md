@@ -40,19 +40,19 @@ I organised the report into three pages, with a financial-year slicer available 
 
 ## Dashboard preview
 
-The screenshots below show the three report pages with the financial-year filter set to **FY2026–27**. The Executive Summary page displays primary sales of **$65.85M** and secondary sales of **$74.47M** for the selected period.
+The screenshots below show the three report pages with the financial-year filter set to **FY2026–27**. The Executive Summary page displays primary sales of **65.85M** and secondary sales of **74.47M** for the selected period.
 
 ### Executive Summary
 
-[Executive Summary dashboard](images/01_executive_summary.png)
+![Executive Summary dashboard](images/01_executive_summary.png)
 
 ### Product Analysis
 
-[Product Analysis dashboard](images/02_product_analysis.png)
+![Product Analysis dashboard](images/02_product_analysis.png)
 
 ### Distributor Analysis
 
-[Distributor Analysis dashboard](images/03_distributor_analysis.png)
+![Distributor Analysis dashboard](images/03_distributor_analysis.png)
 
 
 ## Key findings
@@ -93,7 +93,7 @@ Each page includes a financial-year slicer and uses a consistent layout. The rep
 
 ## Data and data model
 
-- **Source:** `FMCG_Sales_Data.xlsx`, a synthetic FMCG dataset used in a Power BI course. The company is fictional and the dataset does not contain real customer data. The tables are also available as CSV files in [`/data`](data/).
+- **Source:** `FMCG_Sales_Data.xlsx`, a synthetic FMCG dataset used in a Power BI course. The company is fictional and the dataset does not contain real customer data. The workbook is also available as CSV files in [`/data`](data/).
 - **Data volume:** 5,258 primary invoice lines, 12,637 secondary sales rows, 575 target rows, and 360 coverage rows.
 - **Product and business dimensions:** 18 SKUs, 10 brands, 4 categories, 28 distributors, and 15 states.
 - **Period covered:** January 2025 to June 2026, spanning FY2024–25, FY2025–26, and FY2026–27 (April–March financial years).
